@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device‑width, initial-scale=1.0">
+  <title>Accueil – Recrutement Entreprise</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Nom de l’entreprise</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="offres.html">Offres d’emploi</a></li>
+        <li><a href="postuler.html">Postuler</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h2>Rejoignez‑nous</h2>
+      <p>Bienvenue sur notre plateforme de recrutement. Découvrez nos offres et envoyez votre candidature facilement.</p>
+    </section>
+
+    <section id="valeurs">
+      <h2>Nos valeurs</h2>
+      <p>Excellence – Innovation – Diversité – Engagement.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Nom de l’entreprise – Tous droits réservés.</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device‑width, initial-scale=1.0">
+  <title>Offres d’emploi – Recrutement</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Nom de l’entreprise</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="offres.html">Offres d’emploi</a></li>
+        <li><a href="postuler.html">Postuler</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="liste‑offres">
+      <h2>Nos offres</h2>
+      <ul>
+        <li><strong>Poste 1 :</strong> Description brève – <a href="postuler.html">Postuler</a></li>
+        <li><strong>Poste 2 :</strong> Description brève – <a href="postuler.html">Postuler</a></li>
+        <li><strong>Poste 3 :</strong> Description brève – <a href="postuler.html">Postuler</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Nom de l’entreprise – Tous droits réservés.</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device‑width, initial-scale=1.0">
+  <title>Postuler – Recrutement</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Nom de l’entreprise</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="offres.html">Offres d’emploi</a></li>
+        <li><a href="postuler.html">Postuler</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="formulaire‑candidature">
+      <h2>Formulaire de candidature</h2>
+      <form action="backend/process.php" method="POST" enctype="multipart/form-data">
+        <label for="nom">Nom complet :</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="tel">Téléphone :</label>
+        <input type="tel" id="tel" name="tel" required>
+
+        <label for="cv">Télécharger votre CV :</label>
+        <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <button type="submit">Envoyer ma candidature</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Nom de l’entreprise – Tous droits réservés.</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+/* Reset de base */
+* {
+  margin: 0;
+  padding: 0;
+  box‑sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans‑serif;
+  line-height: 1.6;
+  color: #333;
+  background‑color: #f9f9f9;
+}
+
+header {
+  background‑color: #004d99;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list‑style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font‑weight: bold;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+footer {
+  background‑color: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Formulaire */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  background‑color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box‑shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+form button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  background‑color: #004d99;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background‑color: #003366;
+}
+
+/* Responsive simple */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+// (Optionnel) Ajoutez ici des scripts si besoin
+console.log("Site de recrutement prêt !");
+<?php
+// Traitement simple de formulaire. À adapter selon hébergement, sécurité, validation, etc.
+
+if($_SERVER["REQUEST_METHOD"] == "POST"){
+    $nom = htmlspecialchars($_POST["nom"]);
+    $email = filter_var($_POST["email"], FILTER_VALIDATE_EMAIL);
+    $tel = htmlspecialchars($_POST["tel"]);
+
+    // gestion du fichier CV
+    if(isset($_FILES["cv"]) && $_FILES["cv"]["error"] == 0){
+        $upload_dir = "uploads/";
+        if(!is_dir($upload_dir)) {
+            mkdir($upload_dir, 0755, true);
+        }
+        $dest = $upload_dir . basename($_FILES["cv"]["name"]);
+        if(move_uploaded_file($_FILES["cv"]["tmp_name"], $dest)){
+            // fichier uploadé
+        } else {
+            echo "Erreur lors du téléchargement du CV.";
+            exit;
+        }
+    } else {
+        echo "Veuillez télécharger votre CV.";
+        exit;
+    }
+
+    // Ici vous pouvez enregistrer dans une base de données, envoyer un email, etc.
+    echo "Merci " . $nom . ", votre candidature a bien été envoyée.";
+} else {
+    echo "Méthode non autorisée.";
+}
+?>
+
